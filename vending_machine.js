@@ -1,3 +1,32 @@
+/**
+ * 최초 실행 함수 - main()
+ */
+
+// 최초 실행 함수
+function main() {
+  console.log('* 캔음료 자판기 시뮬레이션 *')
+
+  // 자판기 초기화
+  initializeVendingMachine()
+
+  // 전원 on
+  powerOn()
+
+  // 돈 투입
+  insertMoney(2000)
+
+  // 음료 선택
+  selectDrink('콜라')
+
+  // 잔돈 반환
+  returnChange()
+
+  // 전원 off
+  powerOff()
+
+  console.log('=== 캔음료 자판기 시뮬레이션 종료 ===')
+}
+
 // 자판기 상태를 관리하는 객체
 const vendingMachineState = {
   isOn: false,
@@ -99,31 +128,6 @@ function initializeVendingMachine() {
   }
 
   console.log('=== 자판기가 초기화되었습니다. ===')
-}
-
-// 최초 실행 함수
-function main() {
-  console.log('* 캔음료 자판기 시뮬레이션 *')
-
-  // 자판기 초기화
-  initializeVendingMachine()
-
-  // 전원 on
-  powerOn()
-
-  // 돈 투입
-  insertMoney(2000)
-
-  // 음료 선택
-  selectDrink('콜라')
-
-  // 잔돈 반환
-  returnChange()
-
-  // 전원 off
-  powerOff()
-
-  console.log('=== 캔음료 자판기 시뮬레이션 종료 ===')
 }
 
 // main 함수 실행
